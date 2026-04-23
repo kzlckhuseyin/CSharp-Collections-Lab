@@ -5,10 +5,10 @@ Bu proje, C# programlama dilindeki temel ve ileri seviye koleksiyon yapıların�
 ## İçerik
 Proje içerisinde aşağıdaki veri yapıları gerçek hayat senaryoları ile uygulanmıştır:
 
-* **List<T>:** Dinamik veri listeleme ve şehir yönetimi.
-* **Dictionary<K, V>:** Anahtar-Değer (Key-Value) çifti ile hızlı veri erişimi (Besin/Kalori Takibi).
+* **List<T>:** Dinamik veri listeleme ve kullanıcı yönetimi.
+* **Dictionary<K, V>:** Anahtar-Değer (Key-Value) çifti ile hızlı veri erişimi (Id/Kullanıcı Takibi).
 * **HashSet<T>:** Benzersiz veri yönetimi (E-posta kayıt sistemi).
-* **Queue<T>:** İlk Giren İlk Çıkar (FIFO) mantığıyla randevu sistemi.
+* **Queue<T>:** İlk Giren İlk Çıkar (FIFO) mantığıyla process yönetme sistemi.
 * **Stack<T>:** Son Giren İlk Çıkar (LIFO) mantığıyla işlem geri alma (Undo) sistemi.
 
 ## Nasıl Çalıştırılır?
